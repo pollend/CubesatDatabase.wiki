@@ -1,3 +1,3 @@
-##List
+##List Page
 
-##Single
+##Item Page
