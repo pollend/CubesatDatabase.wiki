@@ -6,7 +6,7 @@
 * contact_info
 * type ??
 
-##Overivew
+##Overview
 
 - list out the parts associated with this vendor
 - a description of the vendor
