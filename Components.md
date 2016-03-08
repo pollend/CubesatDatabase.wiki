@@ -5,7 +5,7 @@
 * description - should describe the satellite with pictures and what not. i.e selling the sat
 * formal_properties
 
-##Overivew
+##Overview
 
 - list out the satellite related to this part including the the failure state
 - allow users to sort through the satellites and look at the notes left by different owners
