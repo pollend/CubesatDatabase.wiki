@@ -48,4 +48,11 @@ The list page is a large list of sats and their current status and state. succes
 
 ##Single Page
 
-This should be a single page that describes the satellite, and features associated with this satellite. A list of vendors and parts should be placed to the right of the main content area showing the parts that the satellite takes advantage of. Below the parts list will be a accordion like menu that shows the current state and future states of the project. The owners of the sat should be able to cut this list short if a failure end up killing the sat.
+In terms of ownership, sats can be either owned or shared. A share sat is open to community modification and backed by an Editor.
+
+This should be a single page that describes the satellite, and features associated with this satellite. A list of vendors and parts should be placed to the right of the main content area showing the parts that the satellite takes advantage of. Below the parts list will be a accordion like menu that shows the current state and future states of the project. The owners of the sat should be able to modify and add more states if problems arise in the process. 
+
+Each Satellite will provide a not like section that allows users to provide a history of what they are accomplishing and what problems they are having with the build. A comment section for each post can provide users with a means to discuss with the owners.
+
+
+
