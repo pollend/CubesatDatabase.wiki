@@ -12,3 +12,6 @@
 
 ## Site Locks
 - regions of the site can be locked down depending on the state of the region. 
+
+##Modifications
+- Any changes to an article will be sent out and notified to recipients of that article.
