@@ -3,8 +3,8 @@
 
 * Name
 * vendor_website
-*contact_info
-*type ??
+* contact_info
+* type ??
 
 ##Overivew
 
