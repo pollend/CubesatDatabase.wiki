@@ -1,5 +1,4 @@
-
-##Database
+#Database
 
 * tld if it is in orbit. id for object in space 
 * content - should describe the satellite with pictures and what not. i.e selling the sat
@@ -27,7 +26,7 @@
 
 the state should be track from one state to the next with the current date, the state of the parts and any additional notes.
 
-##Overivew
+#Overview
 
 - Track failure state and link the failure modes to the vendor 
 - link failures back to part and vendor and successes
@@ -41,3 +40,12 @@ the state should be track from one state to the next with the current date, the 
 - a list of the parts used by the satellite
 - could potentially group parts by vendor
 
+#Pages
+
+##List Page
+
+The list page is a large list of sats and their current status and state. successes will be marked as green while failures will be marked as red. 
+
+##Single Page
+
+This should be a single page that describes the satellite, and features associated with this satellite. A list of vendors and parts should be placed to the right of the main content showing the parts that the satellite takes advantage of. Below the parts list will be a accordion like menu that shows the current state and future states of the project. The owners of the sat should be able to cut this list short if a failure end up killing the sat.
