@@ -35,14 +35,13 @@ the state should be track from one state to the next with the current date, the 
 - list out failures for vendor and part
 - determine failure mode of parts in detail and list them out on the component page with vendor comments
 
-##List Page
 
-- should allow the user to se
-
-##Item Page
+##Satellite Page
 
 - title for the satellite
 - a description of the satellite
 - a list of all the states that the satellite went through
 - current status of the satellite
 - a list of the parts used by the satellite
+- could potentially group parts by vendor
+
