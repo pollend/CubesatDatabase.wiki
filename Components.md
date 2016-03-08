@@ -13,3 +13,8 @@
 part and best ways to use the part or issues that can be worked around
 - vendors should be able to comment and respond back to problems with their part
 
+##Single
+
+the main portion of the page will have a description area. below this area will list out the variations of the that part with their identification and their relationship back to the satellites listing out failures and successes. 
+ 
+
