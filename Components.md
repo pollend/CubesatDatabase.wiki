@@ -5,6 +5,16 @@
 * description - should describe the satellite with pictures and what not. i.e selling the sat
 * formal_properties
 
+
+##Search Filters
+
+* vendor
+* vendor part #
+* cubesat part #
+* nomenclature
+* discontinued vendor part #
+
+
 ##Overview
 
 - list out the satellite related to this part including the the failure state
@@ -19,5 +29,5 @@ part and best ways to use the part or issues that can be worked around
 ##Single
 
 the main portion of the page will have a description area. below this area will list out the variations of the that part with their identification and their relationship back to the satellites listing out failures and successes. 
- 
+
 
