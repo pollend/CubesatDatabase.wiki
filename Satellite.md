@@ -18,6 +18,7 @@
 - failure mode
 - entry-closed
 - inactive
+- unknown
 - de-orbited
 
 
