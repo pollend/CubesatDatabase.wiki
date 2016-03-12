@@ -28,7 +28,7 @@ the state should be track from one state to the next with the current date, the 
 
 - Track failure state and link the failure modes to the vendor 
 - link failures back to part and vendor and successes
-- probability of part failing for a time period
+- probability of part failing for a time period. MTBF (Mean Time Before Failure)
 - list out failures for vendor and part
 - determine failure mode of parts in detail and list them out on the component page with vendor comments
 - title for the satellite
