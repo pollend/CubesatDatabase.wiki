@@ -5,7 +5,5 @@
 
 ##Database
 
-* objective - the type of part
-* wiki the formal identifier of the part 
 * name - should describe the satellite with pictures and what not. i.e selling the sat
 * content
