@@ -6,23 +6,19 @@
 * wiki - a link that points to a wiki <-- might not be necessary and could be described in the content
 
 ### status
-- planning
-- design
+- planning phase
 - built
 - manifest
 - launched
-- failed
-
-
-### possible states
-- active
-- in-orbit
-- in-development
-- data-collection 
-- data-analysis
-- inactive
-- de-orbited
+- failure mode
+- deorbited
 - entry-closed
+- inactive
+- in-orbit
+- design phase
+- active
+- data collection
+- data analysis
 
 the state should be track from one state to the next with the current date, the state of the parts and any additional notes.
 
