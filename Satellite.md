@@ -4,6 +4,7 @@
 * content - should describe the satellite with pictures and what not. i.e selling the sat
 * name - name of the satellite
 * wiki - a link that points to a wiki <-- might not be necessary and could be described in the content
+* form factor - 3u 1u 2u 6u 12u etc...
 
 ### status
 - design phase
